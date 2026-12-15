@@ -42,7 +42,6 @@ services:
   - type: web
     name: better-cargo-web
     runtime: static
-    region: frankfurt
     buildCommand: cd frontend && npm install && npm run build
     staticPublishPath: frontend/dist
     routes:
