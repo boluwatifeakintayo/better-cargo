@@ -279,6 +279,7 @@ function Footer({ settings }) {
           <Link to="/services">Our services</Link>
           <Link to="/faqs">FAQs</Link>
           <Link to="/privacy">Privacy notice</Link>
+<Link to="/admin">Admin login</Link>
         </div>
         <div>
           <h4>Services</h4>
