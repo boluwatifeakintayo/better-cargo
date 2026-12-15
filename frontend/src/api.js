@@ -1,4 +1,9 @@
-const BASE = import.meta.env.VITE_API_BASE_URL || "/api/v1"
+const PROD_API = "https://better-cargo-api.onrender.com/api/v1"
+const BASE =
+  import.meta.env.VITE_API_BASE_URL ||
+  (typeof window !== "undefined" && window.location.hostname.endsWith(".onrender.com")
+    ? PROD_API
+    : "/api/v1")
 export async function api(path, options = {}) {
   const isForm = options.body instanceof FormData
   const response = await fetch(BASE + path, {
