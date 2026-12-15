@@ -45,7 +45,7 @@ settings_seed = {
     "phones": {"value": ["08143990784", "09127060452"]},
     "email": {"value": "bettercargologistics@gmail.com"},
     "whatsapp_number": {"value": ""},
-    "social_links": {"value": {}},
+    "social_links": {"value": {"instagram": "https://www.instagram.com/bettercargo", "facebook": "https://www.facebook.com/share/19kShnJLtp/?mibextid=wwXIfr"}},
     "logo_url": {"value": ""},
     "hero_headline": {"value": "Your Cargo. Our Commitment. Better Logistics."},
     "hero_subtitle": {
