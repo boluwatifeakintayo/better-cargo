@@ -208,7 +208,7 @@ def login(
         token,
         httponly=True,
         secure=settings.cookie_secure,
-        samesite="lax",
+        samesite="none" if settings.cookie_secure else "lax",
         max_age=28800,
         path="/",
     )
